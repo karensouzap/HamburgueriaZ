@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/logoImageView"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/logo" />
+
+        <TextView
+            android:text="Faça seu pedido"
+            style="@style/EstiloTexto"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/nomeEditText"
+            android:hint="Digite seu nome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <CheckBox
+            android:id="@+id/baconCheckBox"
+            android:text="Adicionar Bacon (+R$2)"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <CheckBox
+            android:id="@+id/queijoCheckBox"
+            android:text="Adicionar Queijo (+R$2)"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <CheckBox
+            android:id="@+id/onionCheckBox"
+            android:text="Adicionar Onion Rings (+R$3)"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Quantidade"
+            style="@style/EstiloTexto"
+            android:layout_marginTop="16dp"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/subtrairButton"
+                android:text="-"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/quantidadeTextView"
+                android:text="1"
+                android:layout_width="50dp"
+                android:gravity="center"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/somarButton"
+                android:text="+"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/valorTextView"
+            android:text="Preço total: R$20"
+            style="@style/EstiloTexto"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:text="Resumo do pedido"
+            style="@style/EstiloTexto"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/resumoTextView"
+            android:text=""
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/enviarButton"
+            android:text="Enviar Pedido"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>

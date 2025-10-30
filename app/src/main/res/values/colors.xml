@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cores padrão do projeto -->
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#D7B49E</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Cores minimalistas rosadas e terrosas -->
+    <color name="rosaClaro">#FFFFFF</color>         <!-- rosa claro -->
+    <color name="terraClaro">#D7B49E</color>        <!-- bege/terra claro -->
+    <color name="terraEscuro">#8B5E3C</color>       <!-- marrom/terra escuro -->
+    <color name="textoPadrao">#4B2E2E</color>       <!-- marrom escuro para textos -->
+</resources>
